@@ -231,7 +231,7 @@ $("export").addEventListener("click",async()=>{
   try {
     const first=choices.first, last=choices.last;
     const students=await BAEmployment.calculate(model,snapshot,first.id,last.id,rules,
-      day=>read(`../snapshot/full/${day}.json`).then(r=>r.json()));
+      year=>read(`../snapshot/full/${year}.json`).then(r=>r.json()));
     const template=await (await read("template.xlsx")).arrayBuffer();
     const url=URL.createObjectURL(await BAEmployment.workbook(template,students,"../avatars/sprite.webp"));
     const link=element("a");

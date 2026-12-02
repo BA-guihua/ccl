@@ -72,9 +72,10 @@
         const day = battle.source_db.slice(3, -3);
         const label = `${student.name} · ${battle.label} · ${rule.bracket}`;
         if (!model.full[day]?.ok) throw Error(`${label}：${model.full[day]?.error || "该期完整明细尚未同步。"}`);
-        if (!shards.has(day)) shards.set(day, loadFull(day));
-        const raw = await shards.get(day);
-        const sample = raw[student.id]?.find(entry => entry.k === battle.id)?.br.find(band => band.b === rule.bracket);
+        const year = day.slice(0,4);
+        if (!shards.has(year)) shards.set(year, loadFull(year));
+        const archive = await shards.get(year);
+        const sample = archive[day]?.[student.id]?.find(entry => entry.k === battle.id)?.br.find(band => band.b === rule.bracket);
         if (!sample?.d) throw Error(`${label}：没有可核实的出场记录。`);
         entries.set(key, {...sample, battle});
       }

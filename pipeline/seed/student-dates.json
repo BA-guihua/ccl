@@ -1,0 +1,1292 @@
+{
+  "10000": {
+    "name": "爱露",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10001": {
+    "name": "艾米",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10002": {
+    "name": "晴奈",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10003": {
+    "name": "日富美",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10004": {
+    "name": "日奈",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10005": {
+    "name": "星野",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10006": {
+    "name": "伊织",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10007": {
+    "name": "真纪",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10008": {
+    "name": "妮露",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10009": {
+    "name": "泉",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10010": {
+    "name": "白子",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10011": {
+    "name": "瞬",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10012": {
+    "name": "堇",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "10013": {
+    "name": "鹤城",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13000": {
+    "name": "茜",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13001": {
+    "name": "千世",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13002": {
+    "name": "明里",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13003": {
+    "name": "莲见",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13004": {
+    "name": "野宫",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13005": {
+    "name": "佳代子",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13006": {
+    "name": "睦月",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13007": {
+    "name": "纯子",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13008": {
+    "name": "芹香",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13009": {
+    "name": "椿",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "13010": {
+    "name": "优香",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "16000": {
+    "name": "春香",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "16001": {
+    "name": "明日奈",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "16002": {
+    "name": "琴里",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "16003": {
+    "name": "铃美",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "16004": {
+    "name": "菲娜",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "20000": {
+    "name": "响",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "20001": {
+    "name": "花凛",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "20002": {
+    "name": "纱绫",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "23000": {
+    "name": "爱理",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "23001": {
+    "name": "风香",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "23002": {
+    "name": "花江",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "23003": {
+    "name": "晴",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "23004": {
+    "name": "歌原",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "23005": {
+    "name": "绫音",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "26000": {
+    "name": "千夏",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "26001": {
+    "name": "小玉",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "26002": {
+    "name": "朱莉",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "26003": {
+    "name": "芹娜",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "26004": {
+    "name": "志美子",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "26005": {
+    "name": "好美",
+    "release": "2021-02-04",
+    "template_order": null
+  },
+  "20003": {
+    "name": "真白",
+    "release": "2021-02-11",
+    "template_order": null
+  },
+  "10014": {
+    "name": "泉奈",
+    "release": "2021-02-25",
+    "template_order": null
+  },
+  "23006": {
+    "name": "静子",
+    "release": "2021-02-25",
+    "template_order": null
+  },
+  "10015": {
+    "name": "爱丽丝",
+    "release": "2021-03-25",
+    "template_order": null
+  },
+  "10016": {
+    "name": "绿",
+    "release": "2021-04-08",
+    "template_order": null
+  },
+  "13011": {
+    "name": "桃",
+    "release": "2021-04-08",
+    "template_order": null
+  },
+  "10017": {
+    "name": "切里诺",
+    "release": "2021-04-29",
+    "template_order": null
+  },
+  "10018": {
+    "name": "柚子",
+    "release": "2021-05-13",
+    "template_order": null
+  },
+  "10019": {
+    "name": "梓",
+    "release": "2021-05-27",
+    "template_order": null
+  },
+  "23007": {
+    "name": "花子",
+    "release": "2021-05-27",
+    "template_order": null
+  },
+  "10020": {
+    "name": "小春",
+    "release": "2021-06-10",
+    "template_order": null
+  },
+  "10021": {
+    "name": "梓（泳装）",
+    "release": "2021-06-30",
+    "template_order": null
+  },
+  "20004": {
+    "name": "真白（泳装）",
+    "release": "2021-06-30",
+    "template_order": null
+  },
+  "20005": {
+    "name": "日富美（泳装）",
+    "release": "2021-07-15",
+    "template_order": null
+  },
+  "10022": {
+    "name": "日奈（泳装）",
+    "release": "2021-07-29",
+    "template_order": null
+  },
+  "10023": {
+    "name": "伊织（泳装）",
+    "release": "2021-07-29",
+    "template_order": null
+  },
+  "10024": {
+    "name": "白子（骑行）",
+    "release": "2021-08-12",
+    "template_order": null
+  },
+  "10025": {
+    "name": "瞬（小）",
+    "release": "2021-08-26",
+    "template_order": null
+  },
+  "13012": {
+    "name": "桐乃",
+    "release": "2021-08-26",
+    "template_order": null
+  },
+  "20006": {
+    "name": "纱绫（便服）",
+    "release": "2021-09-09",
+    "template_order": null
+  },
+  "10026": {
+    "name": "妮露（邦妮）",
+    "release": "2021-09-29",
+    "template_order": null
+  },
+  "10027": {
+    "name": "花凛（邦妮）",
+    "release": "2021-09-29",
+    "template_order": null
+  },
+  "10028": {
+    "name": "明日奈（邦妮）",
+    "release": "2021-10-12",
+    "template_order": null
+  },
+  "10029": {
+    "name": "夏",
+    "release": "2021-10-27",
+    "template_order": null
+  },
+  "23008": {
+    "name": "玛丽",
+    "release": "2021-10-27",
+    "template_order": null
+  },
+  "20007": {
+    "name": "初音未来",
+    "release": "2021-11-03",
+    "template_order": null
+  },
+  "20008": {
+    "name": "亚子",
+    "release": "2021-11-17",
+    "template_order": null
+  },
+  "20009": {
+    "name": "切里诺（温泉）",
+    "release": "2021-11-30",
+    "template_order": null
+  },
+  "10030": {
+    "name": "千夏（温泉）",
+    "release": "2021-11-30",
+    "template_order": null
+  },
+  "20010": {
+    "name": "和香（温泉）",
+    "release": "2021-12-15",
+    "template_order": null
+  },
+  "10031": {
+    "name": "爱露（新年）",
+    "release": "2021-12-29",
+    "template_order": null
+  },
+  "10032": {
+    "name": "睦月（新年）",
+    "release": "2021-12-29",
+    "template_order": null
+  },
+  "20011": {
+    "name": "芹香（新年）",
+    "release": "2022-01-12",
+    "template_order": null
+  },
+  "10033": {
+    "name": "若藻",
+    "release": "2022-01-26",
+    "template_order": null
+  },
+  "20012": {
+    "name": "濑名",
+    "release": "2022-01-30",
+    "template_order": null
+  },
+  "20013": {
+    "name": "千寻",
+    "release": "2022-01-30",
+    "template_order": null
+  },
+  "10034": {
+    "name": "三森",
+    "release": "2022-02-09",
+    "template_order": null
+  },
+  "10035": {
+    "name": "忧",
+    "release": "2022-02-23",
+    "template_order": null
+  },
+  "10036": {
+    "name": "日向",
+    "release": "2022-02-23",
+    "template_order": null
+  },
+  "10037": {
+    "name": "真里奈",
+    "release": "2022-03-09",
+    "template_order": null
+  },
+  "10038": {
+    "name": "宫子",
+    "release": "2022-03-23",
+    "template_order": null
+  },
+  "20014": {
+    "name": "咲",
+    "release": "2022-03-23",
+    "template_order": null
+  },
+  "10039": {
+    "name": "美游",
+    "release": "2022-04-06",
+    "template_order": null
+  },
+  "20015": {
+    "name": "枫",
+    "release": "2022-04-27",
+    "template_order": null
+  },
+  "20016": {
+    "name": "伊吕波",
+    "release": "2022-04-27",
+    "template_order": null
+  },
+  "10040": {
+    "name": "月咏",
+    "release": "2022-05-11",
+    "template_order": null
+  },
+  "10041": {
+    "name": "美咲",
+    "release": "2022-05-24",
+    "template_order": null
+  },
+  "20017": {
+    "name": "日和",
+    "release": "2022-05-24",
+    "template_order": null
+  },
+  "10042": {
+    "name": "亚津子",
+    "release": "2022-06-08",
+    "template_order": null
+  },
+  "10043": {
+    "name": "若藻（泳装）",
+    "release": "2022-06-22",
+    "template_order": null
+  },
+  "10044": {
+    "name": "野宫（泳装）",
+    "release": "2022-06-22",
+    "template_order": null
+  },
+  "10045": {
+    "name": "星野（泳装）",
+    "release": "2022-07-20",
+    "template_order": null
+  },
+  "10046": {
+    "name": "泉奈（泳装）",
+    "release": "2022-07-25",
+    "template_order": null
+  },
+  "10047": {
+    "name": "千世（泳装）",
+    "release": "2022-07-25",
+    "template_order": null
+  },
+  "10048": {
+    "name": "纱织",
+    "release": "2022-08-09",
+    "template_order": null
+  },
+  "20018": {
+    "name": "萌绘",
+    "release": "2022-08-24",
+    "template_order": null
+  },
+  "10049": {
+    "name": "和纱",
+    "release": "2022-08-24",
+    "template_order": null
+  },
+  "10050": {
+    "name": "心奈",
+    "release": "2022-09-21",
+    "template_order": null
+  },
+  "10051": {
+    "name": "歌原（应援团）",
+    "release": "2022-09-28",
+    "template_order": null
+  },
+  "10052": {
+    "name": "诺亚",
+    "release": "2022-09-28",
+    "template_order": null
+  },
+  "20019": {
+    "name": "茜（邦妮）",
+    "release": "2022-10-12",
+    "template_order": null
+  },
+  "10053": {
+    "name": "优香（体操服）",
+    "release": "2022-10-26",
+    "template_order": null
+  },
+  "10054": {
+    "name": "玛丽（体操服）",
+    "release": "2022-10-26",
+    "template_order": null
+  },
+  "20020": {
+    "name": "日鞠",
+    "release": "2022-11-16",
+    "template_order": null
+  },
+  "10055": {
+    "name": "时雨",
+    "release": "2022-11-30",
+    "template_order": null
+  },
+  "10056": {
+    "name": "芹娜（圣诞）",
+    "release": "2022-12-14",
+    "template_order": null
+  },
+  "20021": {
+    "name": "花江（圣诞）",
+    "release": "2022-12-14",
+    "template_order": null
+  },
+  "10057": {
+    "name": "晴奈（新年）",
+    "release": "2022-12-28",
+    "template_order": null
+  },
+  "20022": {
+    "name": "风香（新年）",
+    "release": "2022-12-28",
+    "template_order": null
+  },
+  "10058": {
+    "name": "美祢",
+    "release": "2023-01-11",
+    "template_order": null
+  },
+  "10059": {
+    "name": "未花",
+    "release": "2023-01-24",
+    "template_order": null
+  },
+  "10060": {
+    "name": "惠",
+    "release": "2023-01-31",
+    "template_order": null
+  },
+  "20023": {
+    "name": "康娜",
+    "release": "2023-01-31",
+    "template_order": null
+  },
+  "10061": {
+    "name": "樱子",
+    "release": "2023-02-10",
+    "template_order": null
+  },
+  "10062": {
+    "name": "时",
+    "release": "2023-02-22",
+    "template_order": null
+  },
+  "20024": {
+    "name": "渚",
+    "release": "2023-02-22",
+    "template_order": null
+  },
+  "10063": {
+    "name": "小雪",
+    "release": "2023-03-08",
+    "template_order": null
+  },
+  "10064": {
+    "name": "佳代子（新年）",
+    "release": "2023-03-22",
+    "template_order": null
+  },
+  "20025": {
+    "name": "春香（新年）",
+    "release": "2023-03-22",
+    "template_order": null
+  },
+  "10065": {
+    "name": "果穗",
+    "release": "2023-04-12",
+    "template_order": null
+  },
+  "10066": {
+    "name": "爱丽丝（女仆）",
+    "release": "2023-04-26",
+    "template_order": null
+  },
+  "10067": {
+    "name": "时（邦妮）",
+    "release": "2023-04-26",
+    "template_order": null
+  },
+  "10068": {
+    "name": "玲纱",
+    "release": "2023-05-10",
+    "template_order": null
+  },
+  "10069": {
+    "name": "瑠海",
+    "release": "2023-05-24",
+    "template_order": null
+  },
+  "10070": {
+    "name": "南",
+    "release": "2023-05-24",
+    "template_order": null
+  },
+  "20026": {
+    "name": "实梨",
+    "release": "2023-06-07",
+    "template_order": null
+  },
+  "10071": {
+    "name": "宫子（泳装）",
+    "release": "2023-06-21",
+    "template_order": null
+  },
+  "10072": {
+    "name": "咲（泳装）",
+    "release": "2023-06-21",
+    "template_order": null
+  },
+  "20027": {
+    "name": "白子（泳装）",
+    "release": "2023-07-17",
+    "template_order": null
+  },
+  "10073": {
+    "name": "忧（泳装）",
+    "release": "2023-07-24",
+    "template_order": null
+  },
+  "20028": {
+    "name": "日向（泳装）",
+    "release": "2023-07-24",
+    "template_order": null
+  },
+  "10074": {
+    "name": "花子（泳装）",
+    "release": "2023-08-02",
+    "template_order": null
+  },
+  "20029": {
+    "name": "三森（泳装）",
+    "release": "2023-08-16",
+    "template_order": null
+  },
+  "10075": {
+    "name": "芽瑠",
+    "release": "2023-08-23",
+    "template_order": null
+  },
+  "13013": {
+    "name": "红叶",
+    "release": "2023-08-23",
+    "template_order": null
+  },
+  "10076": {
+    "name": "琴里（应援团）",
+    "release": "2023-09-06",
+    "template_order": null
+  },
+  "20030": {
+    "name": "晴奈（体操服）",
+    "release": "2023-09-15",
+    "template_order": null
+  },
+  "10077": {
+    "name": "一花",
+    "release": "2023-09-27",
+    "template_order": null
+  },
+  "10078": {
+    "name": "霞",
+    "release": "2023-09-27",
+    "template_order": null
+  },
+  "20031": {
+    "name": "时雨（温泉）",
+    "release": "2023-10-11",
+    "template_order": null
+  },
+  "10079": {
+    "name": "御坂美琴",
+    "release": "2023-10-24",
+    "template_order": null
+  },
+  "10080": {
+    "name": "食蜂操祈",
+    "release": "2023-10-24",
+    "template_order": null
+  },
+  "10081": {
+    "name": "紫",
+    "release": "2023-11-08",
+    "template_order": null
+  },
+  "10082": {
+    "name": "莲华",
+    "release": "2023-11-22",
+    "template_order": null
+  },
+  "10083": {
+    "name": "桔梗",
+    "release": "2023-11-22",
+    "template_order": null
+  },
+  "20032": {
+    "name": "艾米（泳装）",
+    "release": "2023-12-06",
+    "template_order": null
+  },
+  "10084": {
+    "name": "小玉（露营）",
+    "release": "2023-12-27",
+    "template_order": null
+  },
+  "10085": {
+    "name": "晴（露营）",
+    "release": "2023-12-27",
+    "template_order": null
+  },
+  "10087": {
+    "name": "亚子（礼服）",
+    "release": "2024-01-24",
+    "template_order": null
+  },
+  "20033": {
+    "name": "真琴",
+    "release": "2024-01-24",
+    "template_order": null
+  },
+  "10086": {
+    "name": "日奈（礼服）",
+    "release": "2024-01-31",
+    "template_order": null
+  },
+  "10088": {
+    "name": "佳代子（礼服）",
+    "release": "2024-02-21",
+    "template_order": null
+  },
+  "10089": {
+    "name": "爱露（礼服）",
+    "release": "2024-02-21",
+    "template_order": null
+  },
+  "20034": {
+    "name": "明里（新年）",
+    "release": "2024-03-06",
+    "template_order": null
+  },
+  "10090": {
+    "name": "海香",
+    "release": "2024-03-27",
+    "template_order": null
+  },
+  "20035": {
+    "name": "椿（导游）",
+    "release": "2024-03-27",
+    "template_order": null
+  },
+  "10091": {
+    "name": "和纱（乐队）",
+    "release": "2024-04-24",
+    "template_order": null
+  },
+  "10092": {
+    "name": "好美（乐队）",
+    "release": "2024-04-24",
+    "template_order": null
+  },
+  "10093": {
+    "name": "绮罗罗",
+    "release": "2024-05-08",
+    "template_order": null
+  },
+  "10094": {
+    "name": "桃（女仆）",
+    "release": "2024-05-22",
+    "template_order": null
+  },
+  "10095": {
+    "name": "绿（女仆）",
+    "release": "2024-05-22",
+    "template_order": null
+  },
+  "20036": {
+    "name": "芹香（泳装）",
+    "release": "2024-06-05",
+    "template_order": null
+  },
+  "10096": {
+    "name": "康娜（泳装）",
+    "release": "2024-06-26",
+    "template_order": null
+  },
+  "20037": {
+    "name": "吹雪（泳装）",
+    "release": "2024-06-26",
+    "template_order": null
+  },
+  "10097": {
+    "name": "萌绘（泳装）",
+    "release": "2024-07-10",
+    "template_order": null
+  },
+  "10098": {
+    "name": "星野（武装）",
+    "release": "2024-07-22",
+    "template_order": null
+  },
+  "10100": {
+    "name": "白子＊恐怖",
+    "release": "2024-07-22",
+    "template_order": null
+  },
+  "10101": {
+    "name": "纱织（泳装）",
+    "release": "2024-07-29",
+    "template_order": null
+  },
+  "10102": {
+    "name": "日和（泳装）",
+    "release": "2024-07-29",
+    "template_order": null
+  },
+  "10103": {
+    "name": "真里奈（旗袍）",
+    "release": "2024-08-21",
+    "template_order": null
+  },
+  "20038": {
+    "name": "巴（旗袍）",
+    "release": "2024-08-21",
+    "template_order": null
+  },
+  "10104": {
+    "name": "丽情",
+    "release": "2024-09-25",
+    "template_order": null
+  },
+  "20039": {
+    "name": "妃咲",
+    "release": "2024-09-25",
+    "template_order": null
+  },
+  "10105": {
+    "name": "玛丽（偶像）",
+    "release": "2024-10-23",
+    "template_order": null
+  },
+  "10106": {
+    "name": "樱子（偶像）",
+    "release": "2024-10-23",
+    "template_order": null
+  },
+  "10107": {
+    "name": "千明",
+    "release": "2024-11-20",
+    "template_order": null
+  },
+  "20040": {
+    "name": "皋月",
+    "release": "2024-11-20",
+    "template_order": null
+  },
+  "10108": {
+    "name": "优香（睡衣）",
+    "release": "2024-12-24",
+    "template_order": null
+  },
+  "10109": {
+    "name": "诺亚（睡衣）",
+    "release": "2024-12-24",
+    "template_order": null
+  },
+  "10110": {
+    "name": "圣娅",
+    "release": "2025-01-20",
+    "template_order": null
+  },
+  "10112": {
+    "name": "明日奈（制服）",
+    "release": "2025-01-20",
+    "template_order": null
+  },
+  "10111": {
+    "name": "妮露（制服）",
+    "release": "2025-01-27",
+    "template_order": null
+  },
+  "20041": {
+    "name": "莉音",
+    "release": "2025-01-27",
+    "template_order": null
+  },
+  "20042": {
+    "name": "真纪（露营）",
+    "release": "2025-02-12",
+    "template_order": null
+  },
+  "10113": {
+    "name": "濑名（便服）",
+    "release": "2025-02-26",
+    "template_order": null
+  },
+  "10114": {
+    "name": "朱莉（打工）",
+    "release": "2025-02-26",
+    "template_order": null
+  },
+  "20043": {
+    "name": "泉（正月）",
+    "release": "2025-03-19",
+    "template_order": null
+  },
+  "10115": {
+    "name": "丽",
+    "release": "2025-03-26",
+    "template_order": null
+  },
+  "20044": {
+    "name": "堇（打工）",
+    "release": "2025-03-26",
+    "template_order": null
+  },
+  "10116": {
+    "name": "纱织（礼服）",
+    "release": "2025-04-09",
+    "template_order": null
+  },
+  "10117": {
+    "name": "光",
+    "release": "2025-04-22",
+    "template_order": null
+  },
+  "10118": {
+    "name": "望",
+    "release": "2025-04-22",
+    "template_order": null
+  },
+  "20045": {
+    "name": "菲娜（导游）",
+    "release": "2025-05-14",
+    "template_order": null
+  },
+  "10119": {
+    "name": "名草",
+    "release": "2025-05-21",
+    "template_order": null
+  },
+  "20046": {
+    "name": "尼娅",
+    "release": "2025-05-21",
+    "template_order": null
+  },
+  "10120": {
+    "name": "夏（乐队）",
+    "release": "2025-06-04",
+    "template_order": null
+  },
+  "10121": {
+    "name": "紫（泳装）",
+    "release": "2025-06-25",
+    "template_order": null
+  },
+  "13014": {
+    "name": "莲华（泳装）",
+    "release": "2025-06-25",
+    "template_order": null
+  },
+  "20047": {
+    "name": "桔梗（泳装）",
+    "release": "2025-06-25",
+    "template_order": null
+  },
+  "10123": {
+    "name": "圣娅（泳装）",
+    "release": "2025-07-22",
+    "template_order": null
+  },
+  "10124": {
+    "name": "莲见（泳装）",
+    "release": "2025-07-22",
+    "template_order": null
+  },
+  "20048": {
+    "name": "渚（泳装）",
+    "release": "2025-07-30",
+    "template_order": null
+  },
+  "10122": {
+    "name": "未花（泳装）",
+    "release": "2025-07-30",
+    "template_order": null
+  },
+  "10125": {
+    "name": "绘里",
+    "release": "2025-08-20",
+    "template_order": null
+  },
+  "10126": {
+    "name": "庚",
+    "release": "2025-08-20",
+    "template_order": null
+  },
+  "20049": {
+    "name": "美咲（泳装）",
+    "release": "2025-09-03",
+    "template_order": null
+  },
+  "10127": {
+    "name": "美代",
+    "release": "2025-09-24",
+    "template_order": null
+  },
+  "10128": {
+    "name": "冬",
+    "release": "2025-09-24",
+    "template_order": null
+  },
+  "20050": {
+    "name": "律",
+    "release": "2025-10-08",
+    "template_order": 45
+  },
+  "10129": {
+    "name": "铃美（魔法少女）",
+    "release": "2025-10-22",
+    "template_order": 1
+  },
+  "20051": {
+    "name": "玲纱（魔法少女）",
+    "release": "2025-10-22",
+    "template_order": 2
+  },
+  "16018": {
+    "name": "兰舞",
+    "release": "2025-10-22",
+    "template_order": 3
+  },
+  "10130": {
+    "name": "昴",
+    "release": "2025-11-12",
+    "template_order": 4
+  },
+  "10131": {
+    "name": "贵音",
+    "release": "2025-11-19",
+    "template_order": 5
+  },
+  "20052": {
+    "name": "八云",
+    "release": "2025-11-19",
+    "template_order": 6
+  },
+  "10132": {
+    "name": "月咏（礼服）",
+    "release": "2025-12-24",
+    "template_order": 7
+  },
+  "20053": {
+    "name": "满（礼服）",
+    "release": "2025-12-24",
+    "template_order": 8
+  },
+  "10133": {
+    "name": "莉音（武装）",
+    "release": "2026-01-20",
+    "template_order": 9
+  },
+  "20054": {
+    "name": "日鞠（武装）",
+    "release": "2026-01-20",
+    "template_order": 10
+  },
+  "16019": {
+    "name": "时（武装）",
+    "release": "2026-01-20",
+    "template_order": 11
+  },
+  "10134": {
+    "name": "爱丽丝（武装）",
+    "release": "2026-01-29",
+    "template_order": 12
+  },
+  "10135": {
+    "name": "柯伊",
+    "release": "2026-01-29",
+    "template_order": 13
+  },
+  "10136": {
+    "name": "艾米（武装）",
+    "release": "2026-02-12",
+    "template_order": 14
+  },
+  "20055": {
+    "name": "柚子（武装）",
+    "release": "2026-02-12",
+    "template_order": 15
+  },
+  "20056": {
+    "name": "小雪（睡衣）",
+    "release": "2026-03-04",
+    "template_order": 16
+  },
+  "10137": {
+    "name": "木乃香",
+    "release": "2026-03-18",
+    "template_order": 17
+  },
+  "10138": {
+    "name": "莱娜",
+    "release": "2026-03-18",
+    "template_order": 18
+  },
+  "20057": {
+    "name": "茜（制服）",
+    "release": "2026-04-01",
+    "template_order": 19
+  },
+  "10139": {
+    "name": "妮可",
+    "release": "2026-04-21",
+    "template_order": 20
+  },
+  "10140": {
+    "name": "胡桃",
+    "release": "2026-04-21",
+    "template_order": 21
+  },
+  "16020": {
+    "name": "御伽",
+    "release": "2026-04-21",
+    "template_order": 22
+  },
+  "20058": {
+    "name": "绘梨香",
+    "release": "2026-05-20",
+    "template_order": 23
+  },
+  "10141": {
+    "name": "春香（礼服）",
+    "release": "2026-05-27",
+    "template_order": 24
+  },
+  "20059": {
+    "name": "睦月（礼服）",
+    "release": "2026-05-27",
+    "template_order": 25
+  },
+  "10142": {
+    "name": "名草（泳装）",
+    "release": "2026-06-10",
+    "template_order": 26
+  },
+  "10144": {
+    "name": "瞬（泳装）",
+    "release": "2026-06-24",
+    "template_order": 27
+  },
+  "10145": {
+    "name": "妃咲（泳装）",
+    "release": "2026-06-24",
+    "template_order": 28
+  },
+  "10146": {
+    "name": "真琴（泳装）",
+    "release": "2026-07-29",
+    "template_order": 29
+  },
+  "10147": {
+    "name": "皋月（泳装）",
+    "release": "2026-07-29",
+    "template_order": 30
+  },
+  "26016": {
+    "name": "千明（泳装）",
+    "release": "2026-07-29",
+    "template_order": 31
+  },
+  "10148": {
+    "name": "伊吕波（泳装）",
+    "release": "2026-08-05",
+    "template_order": 32
+  },
+  "20060": {
+    "name": "伊吹（泳装）",
+    "release": "2026-08-05",
+    "template_order": 33
+  },
+  "10150": {
+    "name": "琴音",
+    "release": "2026-08-26",
+    "template_order": 34
+  },
+  "10149": {
+    "name": "心",
+    "release": "2026-08-26",
+    "template_order": 35
+  },
+  "20061": {
+    "name": "霞（泳装）",
+    "release": "2026-09-09",
+    "template_order": 36
+  },
+  "10151": {
+    "name": "安娜",
+    "release": "2026-09-23",
+    "template_order": 37
+  },
+  "20062": {
+    "name": "艾丽娜",
+    "release": "2026-09-23",
+    "template_order": 38
+  },
+  "10152": {
+    "name": "纺",
+    "release": "2026-10-07",
+    "template_order": 39
+  },
+  "10153": {
+    "name": "日富美（赛车服）",
+    "release": "2026-10-28",
+    "template_order": 40
+  },
+  "20063": {
+    "name": "梓（赛车服）",
+    "release": "2026-10-28",
+    "template_order": 41
+  },
+  "26017": {
+    "name": "拉娜",
+    "release": "2026-10-28",
+    "template_order": 42
+  },
+  "10154": {
+    "name": "真奈美",
+    "release": "2026-11-25",
+    "template_order": 43
+  },
+  "20064": {
+    "name": "乌拉拉",
+    "release": "2026-11-25",
+    "template_order": 44
+  }
+}
