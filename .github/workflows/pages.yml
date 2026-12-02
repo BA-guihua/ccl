@@ -1,0 +1,70 @@
+name: 同步数据并发布 GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      recompute:
+        description: "可选：重算某一期，例如 JP/20260930.db"
+        required: false
+        type: string
+
+concurrency:
+  group: ba-usage-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pages: read
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: python -m pip install -r pipeline/requirements.txt
+      - name: 检查赛季并生成站点
+        env:
+          RECOMPUTE: ${{ inputs.recompute }}
+        run: |
+          if [[ -n "$RECOMPUTE" ]]; then
+            python -u pipeline/build.py --recompute "$RECOMPUTE"
+          else
+            python -u pipeline/build.py --sync --full
+          fi
+      - name: 保存快照供下次增量同步
+        run: |
+          git add pipeline/seed site/snapshot site/data.js site/update-status.json site/index.html
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '更新日服数据快照'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: publish
